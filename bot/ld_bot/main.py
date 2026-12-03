@@ -107,7 +107,7 @@ async def dry_check(settings: Settings) -> int:
         est = p.estimate(p.model(ex["model"])["class"], ex["packages"], ex["extras"])
         ok &= list(est.price) == ex["price"] and list(est.days) == ex["days"]
     print("pricing examples:", "ok" if ok else "FAILED")
-    port = 18812
+    port = 18813
     runner = await start_http(app, "127.0.0.1", port)
     base = f"http://127.0.0.1:{port}{settings.api_prefix}"
     async with ClientSession() as s:

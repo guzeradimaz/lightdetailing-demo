@@ -24,7 +24,7 @@ cp .env.example .env            # BOT_TOKEN, ADMIN_IDS
 .venv/bin/python -m ld_bot.main
 ```
 
-Docker: `docker compose up -d --build` (API на 127.0.0.1:8812).
+Docker: `docker compose up -d --build` (API на 127.0.0.1:8813).
 
 ## Данные
 
@@ -37,7 +37,7 @@ Docker: `docker compose up -d --build` (API на 127.0.0.1:8812).
 Сайт шлёт заявку на относительный `../api/lead`. nginx:
 
 ```nginx
-location /demo/lightdetailing/api/ { proxy_pass http://127.0.0.1:8812; proxy_set_header X-Real-IP $remote_addr; }
+location /demo/lightdetailing/api/ { proxy_pass http://127.0.0.1:8813; proxy_set_header X-Real-IP $remote_addr; }
 ```
 
 Без API сайт показывает успех и ссылки на Telegram/Viber студии.

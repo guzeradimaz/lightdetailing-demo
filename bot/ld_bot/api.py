@@ -1,7 +1,7 @@
 """HTTP API для сайта: POST <prefix>/lead, GET <prefix>/health.
 
 Сайт шлёт заявку на относительный ../api/lead, то есть https://guzerchuk.site/demo/lightdetailing/api/lead.
-nginx: location /demo/lightdetailing/api/ { proxy_pass http://127.0.0.1:8812; }
+nginx: location /demo/lightdetailing/api/ { proxy_pass http://127.0.0.1:8813; }
 """
 from __future__ import annotations
 

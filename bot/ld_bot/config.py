@@ -27,7 +27,7 @@ class Settings:
     assets_dir: Path = BOT_DIR / "assets"
     db_path: Path = BOT_DIR / "lightdetailing.db"
     http_host: str = "127.0.0.1"
-    http_port: int = 8812
+    http_port: int = 8813
     api_prefix: str = "/demo/lightdetailing/api"
     trust_proxy: bool = True
     lead_limit: int = 5
@@ -47,7 +47,7 @@ def load_settings(env_file: str | os.PathLike | None = None) -> Settings:
         assets_dir=_path(e("ASSETS_DIR"), BOT_DIR / "assets"),
         db_path=_path(e("DB_PATH"), BOT_DIR / "lightdetailing.db"),
         http_host=e("HTTP_HOST") or "127.0.0.1",
-        http_port=int(e("HTTP_PORT") or 8812),
+        http_port=int(e("HTTP_PORT") or 8813),
         api_prefix=(e("API_PREFIX") or "/demo/lightdetailing/api").rstrip("/"),
         trust_proxy=(e("TRUST_PROXY") or "1") == "1",
         lead_limit=int(e("LEAD_LIMIT") or 5),

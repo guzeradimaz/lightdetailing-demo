@@ -29,7 +29,7 @@ cd bot && .venv/bin/python -m pytest -q && .venv/bin/python -m ld_bot.main --che
 ./deploy.sh                           # static deploy to guzerchuk.site
 ```
 
-Price formula lives in `web/lib/pricing.ts`, mirrored in `bot/ld_bot/pricing.py` and the emulator; `examples` in `pricing.json` are checked by both `web/scripts/check-pricing.ts` and pytest. The site posts leads to the relative `../api/lead` (bot HTTP API on 127.0.0.1:8812); without it the form falls back to success + Telegram/Viber links.
+Price formula lives in `web/lib/pricing.ts`, mirrored in `bot/ld_bot/pricing.py` and the emulator; `examples` in `pricing.json` are checked by both `web/scripts/check-pricing.ts` and pytest. The site posts leads to the relative `../api/lead` (bot HTTP API on 127.0.0.1:8813); without it the form falls back to success + Telegram/Viber links.
 
 All prices are placeholders marked "примерно" until the owner sends real ones.
 
