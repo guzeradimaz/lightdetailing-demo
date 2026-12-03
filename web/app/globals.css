@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Same values as public/tokens.css (KP, bot and insta emulators). */
+  --bg: #09090b;
+  --surface: #121316;
+  --raised: #1a1c20; /* = --surface2 */
+  --line: #26282d;
+  --ink: #f2f4f7; /* = --text */
+  --ink2: #b2b7c0; /* = --text2 */
+  --muted: #7b818c;
+  --accent: #e6ecf5;
+  --accent-ink: #0b0c0f;
+  --ice: #9db4cf;
+  --ok: #5ccb8a;
+  --warn: #ff8a5c;
+  --btn-h: 52px;
+  --bar-h: 34px;
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 72px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Manrope, system-ui, sans-serif;
+  overflow-x: hidden;
+  padding-bottom: var(--bar-h);
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-[1120px] px-4 md:px-8;
+  }
+  .btn {
+    @apply inline-flex h-btn shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-btn px-5 text-[15px] font-bold transition-colors disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-accent text-accent-ink hover:bg-white;
+  }
+  .btn-ghost {
+    @apply btn border border-line bg-surface text-ink hover:bg-raised;
+  }
+  .btn-sm {
+    @apply inline-flex h-10 shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-[11px] px-3.5 text-sm font-semibold transition-colors;
+  }
+  .chip {
+    @apply btn-sm border border-line bg-surface text-ink hover:border-[#3a3d44];
+  }
+  .chip-on {
+    @apply btn-sm border border-accent bg-accent text-accent-ink;
+  }
+  .card {
+    @apply rounded-card border border-line bg-surface;
+  }
+  .eyebrow {
+    @apply text-[11px] font-bold uppercase tracking-[0.16em] text-ice;
+  }
+  .h2 {
+    @apply font-head text-[24px] font-semibold leading-[1.15] tracking-[-0.02em] md:text-[34px];
+  }
+  .input {
+    @apply h-btn w-full rounded-btn border border-line bg-bg px-4 text-[16px] text-ink outline-none placeholder:text-[#5f6470] focus:border-accent;
+  }
+  .demo-tag {
+    @apply inline-flex shrink-0 items-center whitespace-nowrap rounded-md border border-dashed border-[#4a4f56] px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-muted;
+  }
+}

@@ -1,0 +1,32 @@
+/* Light Detailing design tokens: one palette for the proposal, bot and insta emulators.
+   Dark premium: near-black graphite + a cold "light" accent (white with a hint of ice).
+   The Next.js site (web/app/globals.css) uses the same values (--raised = --surface2, --ink = --text). */
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700&display=swap");
+
+:root{
+  --bg:#09090B;          /* page */
+  --surface:#121316;     /* cards */
+  --surface2:#1A1C20;    /* raised / inputs */
+  --line:#26282D;        /* hairlines */
+  --text:#F2F4F7;
+  --text2:#B2B7C0;
+  --muted:#7B818C;
+  --accent:#E6ECF5;      /* the single accent: cold light (the "Light" in the brand) */
+  --accent-ink:#0B0C0F;  /* text on accent */
+  --ice:#9DB4CF;         /* tint of the accent for small labels and links */
+  --ok:#5CCB8A;
+  --danger:#E5604D;
+  --r:14px;
+  --pad:16px;            /* side gutter on phones */
+  --btn-h:52px;          /* fixed button height */
+  --font-head:"Unbounded",system-ui,sans-serif;
+  --font:"Manrope",system-ui,sans-serif;
+  --font-mono:"Manrope",system-ui,sans-serif;
+}
+
+/* Buttons: fixed height, full width by default, no glow shadows. */
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:var(--btn-h);
+  border:0;border-radius:12px;background:var(--accent);color:var(--accent-ink);
+  font:700 15px/1 var(--font);letter-spacing:.01em;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn:disabled{background:#2E3035;color:#7B818C;cursor:default}

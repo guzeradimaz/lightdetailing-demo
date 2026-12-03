@@ -1,0 +1,17 @@
+services:
+  lightdetailing-bot:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATA_DIR: /app/data
+      ASSETS_DIR: /app/assets
+      DB_PATH: /app/state/lightdetailing.db
+      HTTP_HOST: 0.0.0.0
+      HTTP_PORT: 8812
+    volumes:
+      - lightdetailing-state:/app/state
+    ports:
+      - "127.0.0.1:8812:8812"   # наружу не светим, nginx проксирует /demo/lightdetailing/api/
+volumes:
+  lightdetailing-state:

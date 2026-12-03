@@ -1,0 +1,87 @@
+{
+ "brand": "Light Detailing",
+ "city": "Минск",
+ "address": "ул. Щётовка 35",
+ "fullAddress": "Минск, ул. Щётовка 35",
+ "phone": "+375 29 397-98-99",
+ "phoneHref": "tel:+375293979899",
+ "telegram": "Lightdetailing",
+ "telegramUrl": "https://t.me/Lightdetailing",
+ "viber": "viber://chat?number=%2B375293979899",
+ "whatsapp": "https://wa.me/375293979899",
+ "instagram": "lightdetailing",
+ "instagramUrl": "https://www.instagram.com/lightdetailing/",
+ "hours": "часы уточняются",
+ "botUsername": "lightdetailing_demo_bot",
+ "siteUrl": "https://guzerchuk.site/demo/lightdetailing/site/",
+ "mapsQuery": "Light Detailing, Минск, ул. Щётовка 35",
+ "ratings": [
+  {
+   "source": "Google",
+   "rating": 5.0,
+   "reviews": 32,
+   "url": "https://www.google.com/maps/search/?api=1&query=Light%20Detailing%20%D0%A9%D1%91%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%2035%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA"
+  },
+  {
+   "source": "Яндекс",
+   "rating": null,
+   "reviews": 104,
+   "url": "https://yandex.by/maps/?text=Light%20Detailing%20%D0%A9%D1%91%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%2035%20%D0%9C%D0%B8%D0%BD%D1%81%D0%BA"
+  }
+ ],
+ "stages": [
+  {
+   "id": "intake",
+   "n": 1,
+   "name": "Приёмка и осмотр",
+   "short": "приёмка",
+   "emoji": "🔍",
+   "text": "Осмотрели кузов, отметили сколы"
+  },
+  {
+   "id": "prep",
+   "n": 2,
+   "name": "Мойка и подготовка",
+   "short": "подготовка кузова",
+   "emoji": "🧼",
+   "text": "Мойка, обезжиривание, снятие эмблем"
+  },
+  {
+   "id": "film",
+   "n": 3,
+   "name": "Оклейка",
+   "short": "оклейка",
+   "emoji": "🛡",
+   "text": "Клеим плёнку по зонам"
+  },
+  {
+   "id": "assembly",
+   "n": 4,
+   "name": "Сборка",
+   "short": "сборка",
+   "emoji": "🔧",
+   "text": "Ставим на место детали, проверяем края"
+  },
+  {
+   "id": "done",
+   "n": 5,
+   "name": "Готово",
+   "short": "готово",
+   "emoji": "✅",
+   "text": "Машина готова к выдаче"
+  }
+ ],
+ "care": {
+  "film": [
+   "Первую неделю не мойте машину",
+   "Без мойки высоким давлением у края плёнки",
+   "Сколы и пузыри - пишите, посмотрим"
+  ],
+  "ceramic": [
+   "2 недели без химии и автоматической мойки",
+   "Мойка руками, мягкая губка",
+   "Раз в 3 месяца - осмотр покрытия"
+  ]
+ },
+ "reminderDays": 90
+}

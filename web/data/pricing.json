@@ -1,0 +1,1104 @@
+{
+ "currency": "BYN",
+ "note": "Цены примерные, «от-до». Точно - после осмотра машины.",
+ "classes": [
+  {
+   "id": "A",
+   "name": "Малый",
+   "hint": "седан и хэтчбек B-класса"
+  },
+  {
+   "id": "B",
+   "name": "Компакт",
+   "hint": "гольф-класс и небольшие седаны"
+  },
+  {
+   "id": "C",
+   "name": "Кроссовер",
+   "hint": "компактный кроссовер"
+  },
+  {
+   "id": "D",
+   "name": "SUV",
+   "hint": "средний кроссовер и бизнес-седан"
+  },
+  {
+   "id": "E",
+   "name": "Большой",
+   "hint": "полноразмерный SUV и представительский"
+  }
+ ],
+ "packages": [
+  {
+   "id": "risk",
+   "name": "Зоны риска",
+   "short": "Зоны риска",
+   "group": "film",
+   "what": "Капот, бампер, фары, зеркала, стойки",
+   "days": [
+    1,
+    2
+   ],
+   "prices": {
+    "A": [
+     900,
+     1200
+    ],
+    "B": [
+     1000,
+     1400
+    ],
+    "C": [
+     1200,
+     1600
+    ],
+    "D": [
+     1400,
+     1900
+    ],
+    "E": [
+     1700,
+     2300
+    ]
+   }
+  },
+  {
+   "id": "front",
+   "name": "Передняя часть",
+   "short": "Перед",
+   "group": "film",
+   "what": "Капот, бампер, крылья, фары, зеркала, стойки",
+   "days": [
+    2,
+    3
+   ],
+   "prices": {
+    "A": [
+     1400,
+     1900
+    ],
+    "B": [
+     1600,
+     2100
+    ],
+    "C": [
+     1900,
+     2500
+    ],
+    "D": [
+     2200,
+     2900
+    ],
+    "E": [
+     2600,
+     3500
+    ]
+   }
+  },
+  {
+   "id": "full",
+   "name": "Полная оклейка",
+   "short": "Полная",
+   "group": "film",
+   "what": "Весь кузов плёнкой",
+   "days": [
+    5,
+    7
+   ],
+   "prices": {
+    "A": [
+     4200,
+     5200
+    ],
+    "B": [
+     4800,
+     5900
+    ],
+    "C": [
+     5500,
+     6900
+    ],
+    "D": [
+     6500,
+     8000
+    ],
+    "E": [
+     7800,
+     9800
+    ]
+   }
+  },
+  {
+   "id": "polish",
+   "name": "Полировка + керамика",
+   "short": "Полировка",
+   "group": "paint",
+   "what": "Восстановительная полировка и керамика",
+   "days": [
+    2,
+    3
+   ],
+   "prices": {
+    "A": [
+     700,
+     950
+    ],
+    "B": [
+     800,
+     1050
+    ],
+    "C": [
+     900,
+     1200
+    ],
+    "D": [
+     1050,
+     1400
+    ],
+    "E": [
+     1250,
+     1700
+    ]
+   }
+  },
+  {
+   "id": "dryclean",
+   "name": "Химчистка",
+   "short": "Химчистка",
+   "group": "interior",
+   "what": "Салон, потолок, сиденья",
+   "days": [
+    1,
+    1
+   ],
+   "prices": {
+    "A": [
+     250,
+     320
+    ],
+    "B": [
+     280,
+     360
+    ],
+    "C": [
+     320,
+     420
+    ],
+    "D": [
+     380,
+     500
+    ],
+    "E": [
+     450,
+     600
+    ]
+   }
+  }
+ ],
+ "extras": [
+  {
+   "id": "lights",
+   "name": "Плёнка на фары",
+   "price": [
+    150,
+    250
+   ]
+  },
+  {
+   "id": "screens",
+   "name": "Экраны и камеры",
+   "price": [
+    60,
+    120
+   ]
+  },
+  {
+   "id": "antirain",
+   "name": "Антидождь",
+   "price": [
+    60,
+    90
+   ]
+  },
+  {
+   "id": "tint",
+   "name": "Тонировка задней части",
+   "price": [
+    250,
+    400
+   ],
+   "days": 1
+  }
+ ],
+ "rules": {
+  "exclusiveGroups": [
+   "film"
+  ],
+  "daysExtraPerPackage": 1
+ },
+ "popular": [
+  "belgee-x50",
+  "geely-monjaro",
+  "geely-coolray",
+  "haval-jolion",
+  "lixiang-l7",
+  "zeekr-001",
+  "audi-a8",
+  "volkswagen-tiguan"
+ ],
+ "models": [
+  {
+   "id": "belgee-x50",
+   "brand": "Belgee",
+   "name": "X50",
+   "class": "C",
+   "aliases": [
+    "белджи",
+    "белжи"
+   ]
+  },
+  {
+   "id": "belgee-x70",
+   "brand": "Belgee",
+   "name": "X70",
+   "class": "D",
+   "aliases": [
+    "белджи",
+    "белжи"
+   ]
+  },
+  {
+   "id": "belgee-s50",
+   "brand": "Belgee",
+   "name": "S50",
+   "class": "B",
+   "aliases": [
+    "белджи",
+    "белжи"
+   ]
+  },
+  {
+   "id": "geely-coolray",
+   "brand": "Geely",
+   "name": "Coolray",
+   "class": "C",
+   "aliases": [
+    "джили",
+    "кулрей"
+   ]
+  },
+  {
+   "id": "geely-atlas",
+   "brand": "Geely",
+   "name": "Atlas",
+   "class": "D",
+   "aliases": [
+    "джили",
+    "атлас"
+   ]
+  },
+  {
+   "id": "geely-atlas-pro",
+   "brand": "Geely",
+   "name": "Atlas Pro",
+   "class": "C",
+   "aliases": [
+    "джили",
+    "атлас"
+   ]
+  },
+  {
+   "id": "geely-monjaro",
+   "brand": "Geely",
+   "name": "Monjaro",
+   "class": "D",
+   "aliases": [
+    "джили",
+    "монжаро"
+   ]
+  },
+  {
+   "id": "geely-tugella",
+   "brand": "Geely",
+   "name": "Tugella",
+   "class": "D",
+   "aliases": [
+    "джили",
+    "тугелла"
+   ]
+  },
+  {
+   "id": "geely-emgrand",
+   "brand": "Geely",
+   "name": "Emgrand",
+   "class": "B",
+   "aliases": [
+    "джили",
+    "эмгранд"
+   ]
+  },
+  {
+   "id": "geely-okavango",
+   "brand": "Geely",
+   "name": "Okavango",
+   "class": "D",
+   "aliases": [
+    "джили",
+    "окаванго"
+   ]
+  },
+  {
+   "id": "geely-preface",
+   "brand": "Geely",
+   "name": "Preface",
+   "class": "C",
+   "aliases": [
+    "джили"
+   ]
+  },
+  {
+   "id": "haval-jolion",
+   "brand": "Haval",
+   "name": "Jolion",
+   "class": "C",
+   "aliases": [
+    "хавал",
+    "хавейл",
+    "джолион"
+   ]
+  },
+  {
+   "id": "haval-f7",
+   "brand": "Haval",
+   "name": "F7",
+   "class": "C",
+   "aliases": [
+    "хавал",
+    "хавейл"
+   ]
+  },
+  {
+   "id": "haval-h6",
+   "brand": "Haval",
+   "name": "H6",
+   "class": "D",
+   "aliases": [
+    "хавал",
+    "хавейл"
+   ]
+  },
+  {
+   "id": "haval-dargo",
+   "brand": "Haval",
+   "name": "Dargo",
+   "class": "D",
+   "aliases": [
+    "хавал",
+    "хавейл",
+    "дарго"
+   ]
+  },
+  {
+   "id": "haval-h9",
+   "brand": "Haval",
+   "name": "H9",
+   "class": "E",
+   "aliases": [
+    "хавал",
+    "хавейл"
+   ]
+  },
+  {
+   "id": "chery-tiggo-4-pro",
+   "brand": "Chery",
+   "name": "Tiggo 4 Pro",
+   "class": "C",
+   "aliases": [
+    "чери",
+    "тигго"
+   ]
+  },
+  {
+   "id": "chery-tiggo-7-pro",
+   "brand": "Chery",
+   "name": "Tiggo 7 Pro",
+   "class": "C",
+   "aliases": [
+    "чери",
+    "тигго"
+   ]
+  },
+  {
+   "id": "chery-tiggo-8-pro",
+   "brand": "Chery",
+   "name": "Tiggo 8 Pro",
+   "class": "D",
+   "aliases": [
+    "чери",
+    "тигго"
+   ]
+  },
+  {
+   "id": "chery-arrizo-8",
+   "brand": "Chery",
+   "name": "Arrizo 8",
+   "class": "C",
+   "aliases": [
+    "чери",
+    "арризо"
+   ]
+  },
+  {
+   "id": "exeed-lx",
+   "brand": "Exeed",
+   "name": "LX",
+   "class": "C",
+   "aliases": [
+    "эксид"
+   ]
+  },
+  {
+   "id": "exeed-rx",
+   "brand": "Exeed",
+   "name": "RX",
+   "class": "D",
+   "aliases": [
+    "эксид"
+   ]
+  },
+  {
+   "id": "exeed-vx",
+   "brand": "Exeed",
+   "name": "VX",
+   "class": "E",
+   "aliases": [
+    "эксид"
+   ]
+  },
+  {
+   "id": "dongfeng-shine-max",
+   "brand": "Dongfeng",
+   "name": "Shine Max",
+   "class": "C",
+   "aliases": [
+    "донгфенг",
+    "дунфенг"
+   ]
+  },
+  {
+   "id": "dongfeng-580",
+   "brand": "Dongfeng",
+   "name": "580",
+   "class": "D",
+   "aliases": [
+    "донгфенг",
+    "дунфенг"
+   ]
+  },
+  {
+   "id": "dongfeng-box",
+   "brand": "Dongfeng",
+   "name": "Box",
+   "class": "A",
+   "aliases": [
+    "донгфенг",
+    "дунфенг"
+   ]
+  },
+  {
+   "id": "dongfeng-huge",
+   "brand": "Dongfeng",
+   "name": "Huge",
+   "class": "D",
+   "aliases": [
+    "донгфенг",
+    "дунфенг"
+   ]
+  },
+  {
+   "id": "tank-300",
+   "brand": "Tank",
+   "name": "300",
+   "class": "D",
+   "aliases": [
+    "танк"
+   ]
+  },
+  {
+   "id": "tank-500",
+   "brand": "Tank",
+   "name": "500",
+   "class": "E",
+   "aliases": [
+    "танк"
+   ]
+  },
+  {
+   "id": "tank-700",
+   "brand": "Tank",
+   "name": "700",
+   "class": "E",
+   "aliases": [
+    "танк"
+   ]
+  },
+  {
+   "id": "lixiang-l6",
+   "brand": "Lixiang",
+   "name": "L6",
+   "class": "D",
+   "aliases": [
+    "лисян",
+    "лисянг",
+    "li auto"
+   ]
+  },
+  {
+   "id": "lixiang-l7",
+   "brand": "Lixiang",
+   "name": "L7",
+   "class": "D",
+   "aliases": [
+    "лисян",
+    "лисянг",
+    "li auto"
+   ]
+  },
+  {
+   "id": "lixiang-l9",
+   "brand": "Lixiang",
+   "name": "L9",
+   "class": "E",
+   "aliases": [
+    "лисян",
+    "лисянг",
+    "li auto"
+   ]
+  },
+  {
+   "id": "zeekr-001",
+   "brand": "Zeekr",
+   "name": "001",
+   "class": "D",
+   "aliases": [
+    "зикр"
+   ]
+  },
+  {
+   "id": "zeekr-7x",
+   "brand": "Zeekr",
+   "name": "7X",
+   "class": "D",
+   "aliases": [
+    "зикр"
+   ]
+  },
+  {
+   "id": "zeekr-9x",
+   "brand": "Zeekr",
+   "name": "9X",
+   "class": "E",
+   "aliases": [
+    "зикр"
+   ]
+  },
+  {
+   "id": "changan-uni-k",
+   "brand": "Changan",
+   "name": "UNI-K",
+   "class": "D",
+   "aliases": [
+    "чанган"
+   ]
+  },
+  {
+   "id": "changan-cs55-plus",
+   "brand": "Changan",
+   "name": "CS55 Plus",
+   "class": "C",
+   "aliases": [
+    "чанган"
+   ]
+  },
+  {
+   "id": "jetour-dashing",
+   "brand": "Jetour",
+   "name": "Dashing",
+   "class": "C",
+   "aliases": [
+    "джетур"
+   ]
+  },
+  {
+   "id": "jetour-t2",
+   "brand": "Jetour",
+   "name": "T2",
+   "class": "D",
+   "aliases": [
+    "джетур"
+   ]
+  },
+  {
+   "id": "omoda-c5",
+   "brand": "Omoda",
+   "name": "C5",
+   "class": "C",
+   "aliases": [
+    "омода"
+   ]
+  },
+  {
+   "id": "byd-song-plus",
+   "brand": "BYD",
+   "name": "Song Plus",
+   "class": "D",
+   "aliases": [
+    "бид",
+    "бюд"
+   ]
+  },
+  {
+   "id": "byd-seal",
+   "brand": "BYD",
+   "name": "Seal",
+   "class": "D",
+   "aliases": [
+    "бид",
+    "бюд"
+   ]
+  },
+  {
+   "id": "volkswagen-polo",
+   "brand": "Volkswagen",
+   "name": "Polo",
+   "class": "A",
+   "aliases": [
+    "vw",
+    "фольксваген",
+    "поло"
+   ]
+  },
+  {
+   "id": "volkswagen-tiguan",
+   "brand": "Volkswagen",
+   "name": "Tiguan",
+   "class": "C",
+   "aliases": [
+    "vw",
+    "фольксваген",
+    "тигуан"
+   ]
+  },
+  {
+   "id": "volkswagen-passat",
+   "brand": "Volkswagen",
+   "name": "Passat",
+   "class": "C",
+   "aliases": [
+    "vw",
+    "фольксваген",
+    "пассат"
+   ]
+  },
+  {
+   "id": "volkswagen-id4",
+   "brand": "Volkswagen",
+   "name": "ID.4",
+   "class": "C",
+   "aliases": [
+    "vw",
+    "фольксваген"
+   ]
+  },
+  {
+   "id": "volkswagen-id6",
+   "brand": "Volkswagen",
+   "name": "ID.6",
+   "class": "D",
+   "aliases": [
+    "vw",
+    "фольксваген"
+   ]
+  },
+  {
+   "id": "volkswagen-touareg",
+   "brand": "Volkswagen",
+   "name": "Touareg",
+   "class": "E",
+   "aliases": [
+    "vw",
+    "фольксваген",
+    "туарег"
+   ]
+  },
+  {
+   "id": "toyota-corolla",
+   "brand": "Toyota",
+   "name": "Corolla",
+   "class": "B",
+   "aliases": [
+    "тойота",
+    "королла"
+   ]
+  },
+  {
+   "id": "toyota-camry",
+   "brand": "Toyota",
+   "name": "Camry",
+   "class": "D",
+   "aliases": [
+    "тойота",
+    "камри"
+   ]
+  },
+  {
+   "id": "toyota-rav4",
+   "brand": "Toyota",
+   "name": "RAV4",
+   "class": "C",
+   "aliases": [
+    "тойота",
+    "рав"
+   ]
+  },
+  {
+   "id": "toyota-land-cruiser-prado",
+   "brand": "Toyota",
+   "name": "Land Cruiser Prado",
+   "class": "E",
+   "aliases": [
+    "тойота",
+    "прадо",
+    "крузак"
+   ]
+  },
+  {
+   "id": "toyota-land-cruiser-300",
+   "brand": "Toyota",
+   "name": "Land Cruiser 300",
+   "class": "E",
+   "aliases": [
+    "тойота",
+    "крузак",
+    "lc300"
+   ]
+  },
+  {
+   "id": "audi-a4",
+   "brand": "Audi",
+   "name": "A4",
+   "class": "C",
+   "aliases": [
+    "ауди"
+   ]
+  },
+  {
+   "id": "audi-a6",
+   "brand": "Audi",
+   "name": "A6",
+   "class": "D",
+   "aliases": [
+    "ауди"
+   ]
+  },
+  {
+   "id": "audi-a8",
+   "brand": "Audi",
+   "name": "A8",
+   "class": "E",
+   "aliases": [
+    "ауди"
+   ]
+  },
+  {
+   "id": "audi-q5",
+   "brand": "Audi",
+   "name": "Q5",
+   "class": "D",
+   "aliases": [
+    "ауди"
+   ]
+  },
+  {
+   "id": "audi-q7",
+   "brand": "Audi",
+   "name": "Q7",
+   "class": "E",
+   "aliases": [
+    "ауди"
+   ]
+  },
+  {
+   "id": "audi-q8",
+   "brand": "Audi",
+   "name": "Q8",
+   "class": "E",
+   "aliases": [
+    "ауди"
+   ]
+  },
+  {
+   "id": "bmw-3-series",
+   "brand": "BMW",
+   "name": "3 Series",
+   "class": "C",
+   "aliases": [
+    "бмв",
+    "трешка"
+   ]
+  },
+  {
+   "id": "bmw-5-series",
+   "brand": "BMW",
+   "name": "5 Series",
+   "class": "D",
+   "aliases": [
+    "бмв",
+    "пятерка"
+   ]
+  },
+  {
+   "id": "bmw-7-series",
+   "brand": "BMW",
+   "name": "7 Series",
+   "class": "E",
+   "aliases": [
+    "бмв",
+    "семерка"
+   ]
+  },
+  {
+   "id": "bmw-x3",
+   "brand": "BMW",
+   "name": "X3",
+   "class": "D",
+   "aliases": [
+    "бмв",
+    "х3"
+   ]
+  },
+  {
+   "id": "bmw-x5",
+   "brand": "BMW",
+   "name": "X5",
+   "class": "E",
+   "aliases": [
+    "бмв",
+    "х5"
+   ]
+  },
+  {
+   "id": "bmw-x7",
+   "brand": "BMW",
+   "name": "X7",
+   "class": "E",
+   "aliases": [
+    "бмв",
+    "х7"
+   ]
+  },
+  {
+   "id": "mercedes-benz-c-class",
+   "brand": "Mercedes-Benz",
+   "name": "C-Class",
+   "class": "C",
+   "aliases": [
+    "мерседес",
+    "мерс"
+   ]
+  },
+  {
+   "id": "mercedes-benz-e-class",
+   "brand": "Mercedes-Benz",
+   "name": "E-Class",
+   "class": "D",
+   "aliases": [
+    "мерседес",
+    "мерс"
+   ]
+  },
+  {
+   "id": "mercedes-benz-s-class",
+   "brand": "Mercedes-Benz",
+   "name": "S-Class",
+   "class": "E",
+   "aliases": [
+    "мерседес",
+    "мерс"
+   ]
+  },
+  {
+   "id": "mercedes-benz-gle",
+   "brand": "Mercedes-Benz",
+   "name": "GLE",
+   "class": "E",
+   "aliases": [
+    "мерседес",
+    "мерс"
+   ]
+  },
+  {
+   "id": "kia-rio",
+   "brand": "Kia",
+   "name": "Rio",
+   "class": "A",
+   "aliases": [
+    "киа",
+    "рио"
+   ]
+  },
+  {
+   "id": "kia-sportage",
+   "brand": "Kia",
+   "name": "Sportage",
+   "class": "C",
+   "aliases": [
+    "киа",
+    "спортейдж"
+   ]
+  },
+  {
+   "id": "kia-k5",
+   "brand": "Kia",
+   "name": "K5",
+   "class": "C",
+   "aliases": [
+    "киа"
+   ]
+  },
+  {
+   "id": "hyundai-creta",
+   "brand": "Hyundai",
+   "name": "Creta",
+   "class": "B",
+   "aliases": [
+    "хендай",
+    "хундай",
+    "крета"
+   ]
+  },
+  {
+   "id": "hyundai-tucson",
+   "brand": "Hyundai",
+   "name": "Tucson",
+   "class": "C",
+   "aliases": [
+    "хендай",
+    "хундай",
+    "туссан"
+   ]
+  },
+  {
+   "id": "hyundai-santa-fe",
+   "brand": "Hyundai",
+   "name": "Santa Fe",
+   "class": "D",
+   "aliases": [
+    "хендай",
+    "хундай",
+    "санта"
+   ]
+  },
+  {
+   "id": "skoda-octavia",
+   "brand": "Skoda",
+   "name": "Octavia",
+   "class": "B",
+   "aliases": [
+    "шкода",
+    "октавия"
+   ]
+  },
+  {
+   "id": "skoda-kodiaq",
+   "brand": "Skoda",
+   "name": "Kodiaq",
+   "class": "D",
+   "aliases": [
+    "шкода",
+    "кодиак"
+   ]
+  },
+  {
+   "id": "lada-vesta",
+   "brand": "Lada",
+   "name": "Vesta",
+   "class": "A",
+   "aliases": [
+    "лада",
+    "веста"
+   ]
+  },
+  {
+   "id": "tesla-model-3",
+   "brand": "Tesla",
+   "name": "Model 3",
+   "class": "C",
+   "aliases": [
+    "тесла"
+   ]
+  },
+  {
+   "id": "tesla-model-y",
+   "brand": "Tesla",
+   "name": "Model Y",
+   "class": "D",
+   "aliases": [
+    "тесла"
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "model": "belgee-x50",
+   "packages": [
+    "risk"
+   ],
+   "extras": [],
+   "price": [
+    1200,
+    1600
+   ],
+   "days": [
+    1,
+    2
+   ]
+  },
+  {
+   "model": "lixiang-l9",
+   "packages": [
+    "full",
+    "polish"
+   ],
+   "extras": [
+    "screens"
+   ],
+   "price": [
+    9110,
+    11620
+   ],
+   "days": [
+    5,
+    8
+   ]
+  },
+  {
+   "model": "volkswagen-polo",
+   "packages": [
+    "dryclean"
+   ],
+   "extras": [
+    "antirain",
+    "tint"
+   ],
+   "price": [
+    560,
+    810
+   ],
+   "days": [
+    1,
+    2
+   ]
+  }
+ ]
+}
